@@ -7,7 +7,6 @@
 {{$p = $p.ByTitle}}
 {{end}}
 {{$paginator := .Paginate $p}}
-
 <ul class="post-list">
 	{{range $paginator.Pages}}
 	<li>{{.Date.Format "2006-01-02"}} ..... <a href="{{.RelPermalink}}">{{.Title}}</a></li>
