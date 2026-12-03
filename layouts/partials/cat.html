@@ -1,0 +1,7 @@
+<nav aria-label="categories">categories: {{ range $.Site.Taxonomies.categories }}
+    {{ if ne .Page.Title "" }}
+    <span style="font-size: normal; font-style: italic;"><a href="{{ .Page.Permalink | absLangURL }}" title="{{ i18n " posts_categorized_as" }} {{ .Page.Title }}">{{
+        .Page.Title }}</a> / </span>
+    {{ end }}
+
+{{ end }}</nav>

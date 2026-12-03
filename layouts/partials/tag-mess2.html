@@ -1,0 +1,9 @@
+<nav aria-label="tags">
+    tags:
+    {{range $name, $taxonomy := .Site.Taxonomies.tags}} {{ $cnt := .Count }}
+    {{ with $.Site.GetPage (printf "/tags/%s" $name) }}
+    <small><i><a href={{ .RelPermalink }} title="All pages with tag <i>{{$name}}</i>">{{$name}}</a></i></small>
+    <sup>{{$cnt}}</sup>
+    {{end}}
+    {{end}}
+</nav>

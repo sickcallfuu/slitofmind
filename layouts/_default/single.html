@@ -12,10 +12,9 @@
     <main>
         {{.Content}}
     </main>
+<p>.</p>
 
-<p>~</p>
-
-{{with .PrevInSection}}<p>previous: <i><a href="{{.RelPermalink}}">{{.Title}}</a></i>{{end}} |
-    {{with .NextInSection}}next: <i><a href="{{.RelPermalink}}">{{.Title}}</a></i></p>{{end}}
+{{with .PrevInSection}}<p>previous: <i><a href="{{.RelPermalink}}">{{.Title}}</a></i>{{end}}</p>
+    {{with .NextInSection}}<p>next: <i><a href="{{.RelPermalink}}">{{.Title}}</a></i></p>{{end}}
 
 {{end}}

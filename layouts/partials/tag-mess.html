@@ -1,6 +1,6 @@
-<details>
-    <summary>
-        list of tags:
+<details open>
+    <summary id="tags">
+        tags:
     </summary>
     {{range $name, $taxonomy := .Site.Taxonomies.tags}} {{ $cnt := .Count }}
     {{ with $.Site.GetPage (printf "/tags/%s" $name) }}
