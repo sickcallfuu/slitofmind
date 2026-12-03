@@ -108,8 +108,6 @@ hr {
 }
 
 header {
-  display: flex;
-  justify-content:center;
   width: 100%;
   font-size: smaller;
   margin: 0 auto;
@@ -199,10 +197,11 @@ img[class*="emoji"][src$=".svg"] {
   max-width: 100%;
 }
 
-/*dark mode*/
-body:has(#color-mode:checked) {
+@media (prefers-color-scheme: dark) {
+:root {
   --bg: #1a1a1a;
   --text: #d9d9d9;
+}
 
   h1,
   h2,
@@ -229,10 +228,6 @@ body:has(#color-mode:checked) {
 
   hr {
     border: none;
-    border-top: #404040 1px solid;
-  }
-
-  footer {
     border-top: #404040 1px solid;
   }
 

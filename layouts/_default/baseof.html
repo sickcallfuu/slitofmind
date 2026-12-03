@@ -3,12 +3,10 @@
 {{- partial "head.html" . -}}
 
 <body>
+    {{- partial "header.html" . -}}
+    {{- partial "tag-mess.html" . -}}
     <div class="wrapper">
-        {{- partial "header.html" . -}}
-
-        {{- partial "tag-mess.html" . -}}
         {{- block "main" . }}{{- end }}
-
     </div>
     {{- partial "home-img.html" . -}}
     {{- partial "footer.html" . -}}
