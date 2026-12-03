@@ -259,6 +259,10 @@ img[class*="emoji"][src$=".svg"] {
     line-height: 1.8;
   }
 
+  footer {
+  display:inline;
+  }
+
   .post-list {
   font-size: 1.2em;
   line-height: 1.4;
